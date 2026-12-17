@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const text = `Sorry I'm two hours late — my alarm and I had a disagreement about reality, and it won by staying silent.`;
+const text = `Sorry I'm two hours late: my phone updated overnight, moved my alarm to another timezone, and I briefly lived in yesterday.`;
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
